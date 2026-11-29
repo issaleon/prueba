@@ -147,7 +147,6 @@ def cargar_datos_google_sheets(url_csv):
     except Exception:
         return pd.DataFrame(), False
 
-
 @st.cache_data
 def obtener_tabla1():
     """Causas de parada: 85 paradas y 250 horas estimadas por jefatura de planta."""
